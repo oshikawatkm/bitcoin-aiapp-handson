@@ -1111,6 +1111,22 @@ table.rules.node2-t td, table.rules.node2-t th { font-size: 22px; padding-top: 1
 .lawl li::before { content: ""; position: absolute; left: 0; top: 14px; width: 7px; height: 7px; background: var(--crimson); }
 .lawl b { color: var(--ink); }
 
+/* install steps as bulleted lists (Mac / Windows / Linux) */
+.inst2 { position: absolute; left: 0; right: 0; top: 172px; display: grid; grid-template-columns: 1.6fr 1fr; gap: 64px; align-items: start; }
+.inst2 .ih { font-size: 24px; letter-spacing: .16em; color: var(--ink-soft); font-weight: 700; border-bottom: 1.5px solid var(--ink); padding-bottom: 10px; }
+.inst2 code { font-family: var(--font-mono); font-size: 21px; color: var(--ink); background: var(--panel); padding: 1px 8px; }
+.isteps { list-style: none; counter-reset: ist; }
+.isteps > li { counter-increment: ist; position: relative; padding: 12px 0 12px 58px; border-bottom: 1px solid var(--rule); }
+.isteps > li::before { content: counter(ist); position: absolute; left: 0; top: 14px; width: 38px; height: 38px; border: 2px solid var(--crimson); color: var(--crimson); font-family: var(--font-latin); font-size: 24px; font-weight: 600; display: flex; align-items: center; justify-content: center; }
+.isteps > li > b { display: block; font-size: 29px; font-weight: 800; line-height: 1.4; }
+.isteps ul { list-style: none; margin-top: 2px; }
+.isteps ul li { position: relative; font-size: 23px; line-height: 1.55; color: var(--ink-soft); padding-left: 20px; }
+.isteps ul li::before { content: ''; position: absolute; left: 2px; top: .7em; width: 7px; height: 7px; background: var(--ink-faint); }
+.itips { list-style: none; }
+.itips li { position: relative; font-size: 24px; line-height: 1.6; color: var(--ink-soft); padding: 14px 0 14px 26px; border-bottom: 1px solid var(--rule); }
+.itips li::before { content: ''; position: absolute; left: 2px; top: 28px; width: 10px; height: 10px; background: var(--crimson); }
+.itips li b { color: var(--ink); font-weight: 800; }
+
 /* ===========================================
    ENTRANCE ANIMATIONS — disabled
    =========================================== */
@@ -1730,8 +1746,7 @@ body.editing [contenteditable="true"]:focus { outline: 2px solid var(--crimson);
   <div class="body">
     <p class="kicker reveal d1">H-0 — Mac<span class="jp">インストール：Mac</span></p>
     <h2 class="sm reveal d1">Macは<em>Docker Desktop</em>とPolarの2つ。</h2>
-    <div class="steps4 inst reveal d2"><div class="s4"><p class="sn">1</p><b>Docker Desktopを入れる</b><span>公式サイトから .dmg<br>または <span class="mono">brew install --cask<br>docker-desktop</span></span></div><div class="s4"><p class="sn">2</p><b>メモリを割り当てる</b><span>Settings → Resources で<br>4GB以上に</span></div><div class="s4"><p class="sn">3</p><b>Polarを入れる</b><span>GitHub Releases の .dmg を<br>「アプリケーション」へ</span></div><div class="s4 hot"><p class="sn">4</p><b>起動を確認</b><span><span class="mono">docker version</span> が通って<br>Polarが開けばOK</span></div></div>
-    <ul class="notes cols reveal d3 lowered"><li><b>チップを確認</b>：Apple Silicon と Intel でDocker Desktopのインストーラーが違う</li><li><b>macOSのバージョン</b>：Docker Desktopは macOS 14 以降が必要</li><li><b>開けないとき</b>：システム設定 → プライバシーとセキュリティ から許可</li></ul>
+    <div class="inst2 reveal d2"><div><p class="ih">手順</p><ol class="isteps"><li><b>Docker Desktopを入れる</b><ul><li>公式サイトから .dmg をダウンロードして開く</li><li>Homebrewなら <code>brew install --cask docker-desktop</code></li></ul></li><li><b>メモリを割り当てる</b><ul><li>Docker Desktopの Settings → Resources を開く</li><li>メモリを4GB以上にして Apply</li></ul></li><li><b>Polarを入れる</b><ul><li>GitHub Releases から Polar の .dmg をダウンロード</li><li>Polarを「アプリケーション」フォルダへドラッグ</li></ul></li><li><b>起動を確認</b><ul><li>ターミナルで <code>docker version</code> を実行して Server の情報まで出る</li><li>Polarを起動して画面が開けばOK</li></ul></li></ol></div><div><p class="ih">つまずいたら</p><ul class="itips"><li><b>チップを確認</b>：Apple Silicon と Intel でDocker Desktopのインストーラーが違う</li><li><b>macOSのバージョン</b>：Docker Desktopは macOS 14 以降が必要</li><li><b>Polarが開けない</b>：システム設定 → プライバシーとセキュリティ から開くのを許可する</li></ul></div></div>
 
   </div>
 </section>
@@ -1742,8 +1757,7 @@ body.editing [contenteditable="true"]:focus { outline: 2px solid var(--crimson);
   <div class="body">
     <p class="kicker reveal d1">H-0 — Windows<span class="jp">インストール：Windows</span></p>
     <h2 class="sm reveal d1">Windowsは<em>WSL2</em>から入れる。</h2>
-    <div class="steps4 inst reveal d2"><div class="s4"><p class="sn">1</p><b>WSL2を入れる</b><span>管理者のPowerShellで<br><span class="mono">wsl --install</span> → 再起動</span></div><div class="s4"><p class="sn">2</p><b>Docker Desktopを入れる</b><span>公式インストーラーで<br>「Use WSL 2」をオン</span></div><div class="s4"><p class="sn">3</p><b>Polarを入れる</b><span>GitHub Releases の .exe を<br>実行してインストール</span></div><div class="s4 hot"><p class="sn">4</p><b>起動を確認</b><span><span class="mono">docker version</span> が通って<br>Polarが開けばOK</span></div></div>
-    <ul class="notes cols reveal d3 lowered"><li><b>仮想化</b>：BIOS / UEFI で仮想化（VT-x / AMD-V）を有効に</li><li><b>メモリ</b>：WSL2ではWindows側の設定（.wslconfig）で割り当てる</li><li><b>警告が出たら</b>：SmartScreenは「詳細情報」→「実行」</li></ul>
+    <div class="inst2 reveal d2"><div><p class="ih">手順</p><ol class="isteps"><li><b>WSL2を入れる</b><ul><li>PowerShellを「管理者として実行」で開く</li><li><code>wsl --install</code> を実行して、終わったら再起動</li></ul></li><li><b>Docker Desktopを入れる</b><ul><li>公式サイトのインストーラーを実行</li><li>設定で「Use WSL 2」をオンにする</li></ul></li><li><b>Polarを入れる</b><ul><li>GitHub Releases から Polar の .exe をダウンロード</li><li>.exe を実行してインストール</li></ul></li><li><b>起動を確認</b><ul><li>PowerShellで <code>docker version</code> を実行して Server の情報まで出る</li><li>Polarを起動して画面が開けばOK</li></ul></li></ol></div><div><p class="ih">つまずいたら</p><ul class="itips"><li><b>仮想化</b>：BIOS / UEFI で仮想化（VT-x / AMD-V）を有効にする</li><li><b>メモリ</b>：WSL2では Windows側の設定ファイル（<code>.wslconfig</code>）で割り当てる</li><li><b>警告が出たら</b>：SmartScreenは「詳細情報」→「実行」</li></ul></div></div>
 
   </div>
 </section>
@@ -1754,8 +1768,7 @@ body.editing [contenteditable="true"]:focus { outline: 2px solid var(--crimson);
   <div class="body">
     <p class="kicker reveal d1">H-0 — Linux<span class="jp">インストール：Linux</span></p>
     <h2 class="sm reveal d1">Linuxは<em>Docker Engine</em>とPolarのAppImage。</h2>
-    <div class="steps4 inst reveal d2"><div class="s4"><p class="sn">1</p><b>Docker Engineを入れる</b><span><span class="mono">curl -fsSL https://get.docker.com<br>| sh</span></span></div><div class="s4"><p class="sn">2</p><b>dockerグループに入る</b><span><span class="mono">sudo usermod -aG docker $USER</span><br>→ ログインし直す</span></div><div class="s4"><p class="sn">3</p><b>Polarを入れる</b><span>GitHub Releases の AppImage に<br><span class="mono">chmod +x</span> して実行</span></div><div class="s4 hot"><p class="sn">4</p><b>起動を確認</b><span><span class="mono">docker run hello-world</span><br>が通ってPolarが開けばOK</span></div></div>
-    <ul class="notes cols reveal d3 lowered"><li><b>Docker Compose</b>：Polarは compose も使う（上のスクリプトなら一緒に入る）</li><li><b>AppImageが開かない</b>：Ubuntuでは libfuse2 が必要なことがある</li><li><b>確認済みの環境</b>：PolarはUbuntu・Archで動作確認されている</li></ul>
+    <div class="inst2 reveal d2"><div><p class="ih">手順</p><ol class="isteps"><li><b>Docker Engineを入れる</b><ul><li><code>curl -fsSL https://get.docker.com | sh</code> を実行</li><li>途中で sudo のパスワードを聞かれることがある</li></ul></li><li><b>dockerグループに入る</b><ul><li><code>sudo usermod -aG docker $USER</code> を実行</li><li>ログインし直すと sudo なしで docker が使える</li></ul></li><li><b>Polarを入れる</b><ul><li>GitHub Releases から Polar の AppImage をダウンロード</li><li><code>chmod +x</code> で実行できるようにしてから起動</li></ul></li><li><b>起動を確認</b><ul><li><code>docker run hello-world</code> が通る</li><li>Polarを起動して画面が開けばOK</li></ul></li></ol></div><div><p class="ih">つまずいたら</p><ul class="itips"><li><b>Docker Compose</b>：Polarは compose も使う（上のスクリプトなら一緒に入る）</li><li><b>AppImageが開かない</b>：Ubuntuでは libfuse2 が必要なことがある</li><li><b>確認済みの環境</b>：PolarはUbuntu・Archで動作確認されている</li></ul></div></div>
 
   </div>
 </section>
