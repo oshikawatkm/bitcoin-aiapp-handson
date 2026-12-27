@@ -1098,9 +1098,11 @@ table.rules.node2-t td, table.rules.node2-t th { font-size: 22px; padding-top: 1
 .ruleq { margin-top: 14px; font-size: 19px; color: var(--crimson, #c41e3a); font-weight: 700; letter-spacing: .02em; }
 
 .steps4.rules { top: 170px; }
-.steps4.rules .s4 { min-height: 0; padding: 20px 24px 22px; }
-.steps4.rules .s4 b { font-size: 30px; }
-.steps4.rules .s4 span { font-size: 21px; }
+.steps4.rules { gap: 18px; }
+.steps4.rules .s4 { min-height: 0; margin-right: 0; padding: 22px 24px 24px; background: #fff; border: 2px solid var(--crimson); border-top-width: 10px; }
+.steps4.rules .s4 .sn { display: inline-flex; align-items: center; justify-content: center; width: 46px; height: 46px; border-radius: 50%; background: var(--crimson); color: #fff; font-family: var(--font-jp, 'Shippori Mincho', serif); font-variant-numeric: lining-nums; font-size: 26px; font-weight: 800; margin: 0; }
+.steps4.rules .s4 b { font-size: 31px; margin: 14px 0 10px; color: var(--ink); }
+.steps4.rules .s4 span { font-size: 22px; line-height: 1.6; color: var(--ink); letter-spacing: 0; display: block; }
 .ruleq.rq2 { position: absolute; left: 0; top: 452px; font-size: 22px; margin: 0; }
 .lawrow { position: absolute; left: 0; right: 0; top: 505px; display: grid; grid-template-columns: 220px 1fr; gap: 28px; border-top: 1px solid var(--rule, #d9d4cb); padding-top: 18px; }
 .lawh { font-size: 22px; font-weight: 700; color: var(--ink); line-height: 1.45; margin: 0; }
@@ -2211,10 +2213,10 @@ Tokyo Bitcoin Base のカフェ「cafe3104」のメニューを、Lightning で�
     <p class="kicker reveal d1">3.1 — Rules<span class="jp">作る前に知っておくお金のルール</span></p>
     <h2 class="sm reveal d1">個人で作ると<em>アウト</em>になるアプリ。</h2>
     <div class="steps4 rules reveal d2">
-      <div class="s4 hot"><p class="sn">1</p><b>他人のBTCを預かる</b><span>預かり型のウォレット。<br>LNbitsで他人用の財布を<br>運営するのもこれ</span></div>
-      <div class="s4 hot"><p class="sn">2</p><b>BTCと円を交換する</b><span>暗号資産どうしも同じ。<br>売買・両替を<br>サービスとして提供する</span></div>
-      <div class="s4 hot"><p class="sn">3</p><b>売買を仲介する</b><span>他人のために<br>勧誘・説明・条件交渉を<br>引き受ける</span></div>
-      <div class="s4 hot"><p class="sn">4</p><b>円を預かって送る</b><span>暗号資産とは別に<br>「資金移動業」の<br>対象になる</span></div>
+      <div class="s4 hot"><p class="sn">1</p><b>他人のBTCを預かる</b><span>預かり型のウォレット。<br>LNbitsで他人用の<br>財布を運営するのもこれ。</span></div>
+      <div class="s4 hot"><p class="sn">2</p><b>BTCと円を交換する</b><span>売買・両替を<br>サービスとして提供する。<br>暗号資産どうしも同じ。</span></div>
+      <div class="s4 hot"><p class="sn">3</p><b>売買を仲介する</b><span>他人のために<br>勧誘・説明・条件交渉を<br>引き受ける。</span></div>
+      <div class="s4 hot"><p class="sn">4</p><b>円を預かって送る</b><span>暗号資産とは別の<br>「資金移動業」の<br>対象になる。</span></div>
     </div>
     <div class="lawrow reveal d3"><p class="lawh">2027年7月までに<br>金商法へ移行</p><ul class="lawl"><li>ルールの根拠：資金決済法 → <b>金融商品取引法</b></li><li>業の名前：暗号資産交換業 → <b>暗号資産取引業</b>（預かりも引き続き対象）</li><li>無登録業者への取り締まりが強まる（罰則の引き上げは2026年8月から）</li></ul></div>
     <div class="devnote reveal d4"><div class="label">対象外<i>your own coins</i></div><p style="font-size:27px;line-height:1.55">「自分の店の代金をBTCで受け取る」「自分のsatsを配る」「自分の鍵を持つ」は<span class="em">対象外と考えられる</span>。<br>判断はケースごと。迷ったら作る前に弁護士・税理士・金融庁の窓口へ。</p></div>
