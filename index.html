@@ -72,7 +72,7 @@ h2 small{display:block;font-family:"Cormorant Garamond",serif;font-style:italic;
 <section id="apps">
   <div class="wrap">
     <h2><small>The apps</small>作るアプリ</h2>
-    <p class="lead">どちらもregtest（自分のPCだけで動くテスト用チェーン）で作ります。本物のビットコインは動きません。</p>
+    <p class="lead">どちらもregtest（自分のPCだけで動くテスト用チェーン）で作ります。デモは画面の動きを見るためのモックで、本物のビットコインは動きません。</p>
     <div class="apps">
       <article class="app">
         <img src="assets/cafe3104.jpg" alt="cafe3104のレジ画面。プルドポーク、米粉のガトーショコラ、コーヒーを選んで合計を表示">
@@ -81,7 +81,7 @@ h2 small{display:block;font-family:"Cormorant Garamond",serif;font-style:italic;
           <h3>ビットコインレジ</h3>
           <p>cafe3104のメニューを選ぶとLightningのinvoiceが出て、払うと注文が完了するレジ。</p>
           <ul class="chips"><li>Polar</li><li>Bitcoin Core</li><li>LND</li><li>BTCPay Server</li></ul>
-          <div class="links"><a class="main" href="https://oshikawatkm.github.io/cafe3104-mock/">デモを見る</a><a href="https://oshikawatkm.github.io/cafe3104-mock/prompt.txt">AIに渡すプロンプト</a></div>
+          <div class="links"><a class="main" href="https://oshikawatkm.github.io/cafe3104-mock/">デモを見る</a><a href="prompts/cafe3104-register.txt">AIに渡すプロンプト</a></div>
         </div>
       </article>
       <article class="app">
@@ -91,7 +91,7 @@ h2 small{display:block;font-family:"Cormorant Garamond",serif;font-style:italic;
           <h3>ビットコインお年玉</h3>
           <p>ポチ袋を選んでたたくと金額が決まり、1回だけ使える引き出しQRでsatsを受け取るアプリ。</p>
           <ul class="chips"><li>Polar</li><li>LND</li><li>LNbits</li><li>LNURL-withdraw</li></ul>
-          <div class="links"><a class="main" href="https://oshikawatkm.github.io/otoshidama-mock/">デモを見る</a><a href="https://oshikawatkm.github.io/otoshidama-mock/prompt.txt">AIに渡すプロンプト</a></div>
+          <div class="links"><a class="main" href="https://oshikawatkm.github.io/otoshidama-mock/">デモを見る</a><a href="prompts/otoshidama.txt">AIに渡すプロンプト</a></div>
         </div>
       </article>
     </div>
@@ -113,8 +113,8 @@ tbody th{color:var(--cr);white-space:nowrap}
     <table>
       <thead><tr><th>入れるもの</th><th>何のため</th><th>どこで使う</th></tr></thead>
       <tbody>
-        <tr><th>Docker</th><td>ノードをコンテナで動かす土台。4GB以上のメモリを割り当てる</td><td>ハンズオン①②</td></tr>
-        <tr><th><a href="https://lightningpolar.com/">Polar</a></th><td>regtestのBitcoin・Lightningノードをクリックで立てる（<a href="https://github.com/jamaljsr/polar#readme">OS別の手順</a>）</td><td>ハンズオン①②</td></tr>
+        <tr><th>Docker</th><td>ノードをコンテナで動かす土台。4GB以上のメモリを割り当てる<br>Mac：<a href="https://docs.docker.com/desktop/setup/install/mac-install/">Docker Desktop</a>　Windows：<a href="https://docs.docker.com/desktop/setup/install/windows-install/">Docker Desktop（WSL 2）</a>　Linux：<a href="https://docs.docker.com/engine/install/">Docker Engine</a></td><td>ハンズオン①②</td></tr>
+        <tr><th><a href="https://lightningpolar.com/">Polar</a></th><td>regtestのBitcoin・Lightningノードをクリックで立てる<br><a href="https://github.com/jamaljsr/polar#readme">インストール方法（OS別）</a>　<a href="https://github.com/jamaljsr/polar/releases/latest">ダウンロード（最新版）</a></td><td>ハンズオン①②</td></tr>
         <tr><th>開発ツール</th><td>curl・jq・Python または Node.js・エディタ・AIツール（Claude Codeなど）</td><td>ハンズオン①②</td></tr>
         <tr><th>Blockstream app</th><td>スマホのウォレット（testnet3）。<a href="https://apps.apple.com/app/id1402243590">App Store</a> / <a href="https://play.google.com/store/apps/details?id=com.greenaddress.greenbits_android_wallet">Google Play</a></td><td>ハンズオン②（時間に余裕があれば）</td></tr>
       </tbody>
