@@ -2043,9 +2043,10 @@ body.editing [contenteditable="true"]:focus { outline: 2px solid var(--crimson);
     <p class="kicker reveal d1">H-3 — API<span class="jp">ステップ8：APIを叩く（macaroonの取り方）</span></p>
     <h2 class="sm reveal d1">LNDのREST APIを<em>macaroon付きで</em>叩く。</h2>
     <div class="ho">
-      <ul class="notes reveal d2"><li><b>Polarで取る</b>：LNDを選んで接続タブ → 表示形式を<span class="mono">HEX</span>にしてmacaroonをコピー</li><li><b>ファイルから取る</b>：接続タブでファイルのパスを確認して<span class="mono">xxd</span>でhexに変換</li><li><b>ヘッダーに入れる</b>：<span class="mono">Grpc-Metadata-macaroon: &lt;hex&gt;</span>。TLS証明書は <span class="mono">--cacert</span> に</li><li><b>Bitcoin Core</b>：接続タブのRPCホスト・ユーザー名・パスワードでcurl</li></ul>
-      <div class="reveal d3"><pre class="code big"><span class="c"># ファイルからhexにする</span>
-<span class="p">$</span> xxd -p -c 1000 admin.macaroon
+      <ul class="notes reveal d2"><li><b>Polarで取る</b>：LNDを選んで接続タブ → 表示形式を<span class="mono">HEX</span>にしてmacaroonをコピー</li><li><b>ファイルから取る</b>：Polarのノードのターミナルで<span class="mono">od</span>を使ってhexに変換</li><li><b>ヘッダーに入れる</b>：<span class="mono">Grpc-Metadata-macaroon: &lt;hex&gt;</span>。TLS証明書は <span class="mono">--cacert</span> に</li><li><b>Bitcoin Core</b>：接続タブのRPCホスト・ユーザー名・パスワードでcurl</li></ul>
+      <div class="reveal d3"><pre class="code big"><span class="c"># ノードのターミナルでhexにする（Mac・Windows・Linux共通）</span>
+<span class="p">$</span> cd /home/lnd/.lnd/data/chain/bitcoin/regtest
+<span class="p">$</span> od -An -v -tx1 admin.macaroon | tr -d ' \n'; echo
 <span class="c"># LND（REST）</span>
 <span class="p">$</span> curl --cacert tls.cert \
     -H "Grpc-Metadata-macaroon: &lt;hex&gt;" \
@@ -2421,7 +2422,7 @@ Tokyo Bitcoin Base のカフェ「cafe3104」のメニューを、Lightning で�
 <span class="p">$</span> lncli bakemacaroon invoices:read invoices:write \
     --timeout 3600 --save_to app.macaroon
 <span class="c"># RESTでは、16進にしてヘッダーに入れる</span>
-<span class="p">$</span> MAC=$(xxd -ps -u -c 1000 app.macaroon)
+<span class="p">$</span> MAC=$(od -An -v -tx1 app.macaroon | tr -d ' \n')
 <span class="p">$</span> curl --cacert tls.cert \
     -H "Grpc-Metadata-macaroon: $MAC" \
     https://localhost:8080/v1/invoices</pre>
