@@ -67,6 +67,6 @@ curl・jq・Python または Node.js・エディタ・AIツール（Claude Code 
 
 - `index.html`：トップページ（GitHub Pages で公開）
 - `slides/`：スライド（`slides/index.html` を開く。→ / ← / スペースでページ送り、URL の `#10` でページ指定）
-- `slides/bitcoin-aiapp-handson-slides.pdf`：スライドのPDF（全95ページ）
+- `slides/bitcoin-aiapp-handson-slides.pdf`：スライドのPDF（全96ページ）
 - `prompts/`：AIに渡すプロンプト（デモサイトの prompt.txt と同じ内容）
 - `assets/`：アプリの画面画像
