@@ -7,6 +7,7 @@ Tokyo Bitcoin Base で開催するハンズオン講座のトップページで�
 - 講師：押川拓夢（[@Oskwtkm](https://x.com/Oskwtkm)）
 - 公開ページ：https://oshikawatkm.github.io/bitcoin-aiapp-handson/
 - スライド：https://oshikawatkm.github.io/bitcoin-aiapp-handson/slides/
+- スライドのPDF（ダウンロード用）：[bitcoin-aiapp-handson-slides.pdf](https://github.com/oshikawatkm/bitcoin-aiapp-handson/raw/main/slides/bitcoin-aiapp-handson-slides.pdf)
 
 ## デモサイト
 
@@ -66,5 +67,6 @@ curl・jq・Python または Node.js・エディタ・AIツール（Claude Code 
 
 - `index.html`：トップページ（GitHub Pages で公開）
 - `slides/`：スライド（`slides/index.html` を開く。→ / ← / スペースでページ送り、URL の `#10` でページ指定）
+- `slides/bitcoin-aiapp-handson-slides.pdf`：スライドのPDF（全94ページ）
 - `prompts/`：AIに渡すプロンプト（デモサイトの prompt.txt と同じ内容）
 - `assets/`：アプリの画面画像
