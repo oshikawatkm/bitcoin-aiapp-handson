@@ -1666,12 +1666,28 @@ body.editing [contenteditable="true"]:focus { outline: 2px solid var(--crimson);
   </div>
 </section>
 
+<!-- 17b INTERFACES -->
+<section class="slide" data-section="第2部　超概要 — まとめ">
+  <div class="frame"></div>
+  <header class="masthead"><span>第2部　超概要 — まとめ</span><span class="folio"></span></header>
+  <div class="body">
+    <p class="kicker reveal d1">2.12 — Interfaces<span class="jp">アプリとノードのつなぎ方</span></p>
+    <h2 class="sm reveal d1">アプリから見えるのは<em>RPCとAPI</em>だけ。</h2>
+    <div class="bridge-wrap reveal d2"><svg viewBox="0 0 1560 410" class="bridge" role="img" aria-label="アプリがLightningノードとBitcoinノードのAPIを呼ぶ図"><defs><marker id="brA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#c41e3a"/></marker></defs><rect x="0" y="40" width="330" height="330" class="bx app"/><text x="165" y="190" class="bt app">あなたのアプリ</text><text x="165" y="226" class="bs">Python / JS / Rust …</text><text x="165" y="300" class="bn">片方だけでも</text><text x="165" y="330" class="bn">両方でもOK</text><rect x="690" y="20" width="390" height="140" class="bx "/><text x="885.0" y="86.0" class="bt ">Lightningノード</text><text x="885.0" y="120.0" class="bs">LND / Core Lightning</text><rect x="690" y="250" width="390" height="140" class="bx "/><text x="885.0" y="316.0" class="bt ">Bitcoinノード</text><text x="885.0" y="350.0" class="bs">Bitcoin Core など</text><line x1="885.0" y1="160" x2="885.0" y2="250" class="dep"/><text x="903.0" y="200" class="dl">ブロック・取引を</text><text x="903.0" y="228" class="dl">Bitcoinノードに聞く</text><rect x="1200" y="20" width="360" height="140" class="bx netw"/><text x="1380.0" y="86.0" class="bt netw">Lightningネットワーク</text><text x="1380.0" y="120.0" class="bs">チャネルのつながり</text><rect x="1200" y="250" width="360" height="140" class="bx netw"/><text x="1380.0" y="316.0" class="bt netw">Bitcoinネットワーク</text><text x="1380.0" y="350.0" class="bs">regtest / testnet3 / mainnet</text><line x1="1080" y1="90" x2="1200" y2="90" class="p2p"/><text x="1140.0" y="78" class="pl">P2P</text><line x1="1080" y1="320" x2="1200" y2="320" class="p2p"/><text x="1140.0" y="308" class="pl">P2P</text><path d="M330 120 L 684 90" class="api" marker-end="url(#brA)"/><path d="M330 290 L 684 320" class="api" marker-end="url(#brA)"/><text x="505" y="84" class="al">REST / gRPC</text><text x="505" y="350" class="al">JSON-RPC</text></svg></div>
+    <ul class="notes cols reveal d3 low2">
+      <li><b>Bitcoin Core</b>：JSON-RPCでブロック・取引・ウォレットを操作する</li>
+      <li><b>LND</b>：REST / gRPCでチャネル・invoice・支払いを操作する（macaroonで権限管理）</li>
+      <li><b>ハンズオン①で</b>：PolarのBitcoin CoreとLNDを実際に動かして確かめる</li>
+    </ul>
+  </div>
+</section>
+
 <!-- 18 ON-CHAIN vs LIGHTNING -->
 <section class="slide" data-section="第2部　超概要 — まとめ">
   <div class="frame"></div>
   <header class="masthead"><span>第2部　超概要 — まとめ</span><span class="folio"></span></header>
   <div class="body">
-    <p class="kicker reveal d1">2.12 — Compare<span class="jp">オンチェーンとLightning</span></p>
+    <p class="kicker reveal d1">2.13 — Compare<span class="jp">オンチェーンとLightning</span></p>
     <h2 class="sm reveal d1">高額送金は<em>オンチェーン</em>。少額送金は<em>Lightning</em>。</h2>
     <table class="rules dense reveal d2">
       <thead><tr><th></th><th>オンチェーン</th><th>Lightning</th></tr></thead>
@@ -1692,7 +1708,7 @@ body.editing [contenteditable="true"]:focus { outline: 2px solid var(--crimson);
   <div class="frame"></div>
   <header class="masthead"><span>第2部　超概要 — まとめ</span><span class="folio"></span></header>
   <div class="body">
-    <p class="kicker reveal d1">2.13 — Networks<span class="jp">ネットワークの種類と選び方</span></p>
+    <p class="kicker reveal d1">2.14 — Networks<span class="jp">ネットワークの種類と選び方</span></p>
     <h2 class="sm reveal d1">ローカルから本番へ<em>段階的に</em>。</h2>
     <table class="rules dense reveal d2">
       <thead><tr><th></th><th>regtest</th><th>signet</th><th>testnet4</th><th>mainnet</th></tr></thead>
@@ -2264,22 +2280,6 @@ Tokyo Bitcoin Base のカフェ「cafe3104」のメニューを、Lightning で�
         <div class="mbox"><p class="mh">ecash・その他のL2</p><span class="chip star">Cashu</span><span class="chip">Fedimint</span><span class="chip">Ark</span></div>
       </div><div class="mrow two2"><div class="mbox"><p class="mh">ライブラリ・SDK</p><span class="chip star">BDK</span><span class="chip">LDK</span><span class="chip">bitcoinjs-lib</span><span class="chip">embit</span><span class="chip">Breez SDK</span></div><div class="mbox"><p class="mh">Lightningノード</p><span class="chip star">LND</span><span class="chip bold">Core Lightning</span></div></div><div class="mrow two2"><div class="mbox"><p class="mh">Bitcoinノード</p><span class="chip bold">Bitcoin Core</span><span class="chip bold">btcd</span></div><div class="mbox"><p class="mh">エクスプローラー</p><span class="chip">mempool.space</span><span class="chip">Esplora</span></div></div><div class="mground">Bitcoinネットワーク（第2部で説明）</div></div><div class="mside"><p class="mh">開発・運用ツール</p><span class="chip star">Polar</span><span class="chip star">Nix</span><p class="mnote">ハンズオン①・第4部で</p></div></div></div>
     
-  </div>
-</section>
-
-<section class="slide " data-section="第3部　ソフトウェアの全体像">
-  <div class="frame"></div>
-  <header class="masthead"><span>第3部　ソフトウェアの全体像</span><span class="folio"></span></header>
-  <div class="body">
-    <p class="kicker reveal d1">3.2 — Interfaces<span class="jp">アプリとノードのつなぎ方</span></p>
-    <h2 class="sm reveal d1">アプリから見えるのは<em>RPCとAPI</em>だけ。</h2>
-    <div class="bridge-wrap reveal d2"><svg viewBox="0 0 1560 410" class="bridge" role="img" aria-label="アプリがLightningノードとBitcoinノードのAPIを呼ぶ図"><defs><marker id="brA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#c41e3a"/></marker></defs><rect x="0" y="40" width="330" height="330" class="bx app"/><text x="165" y="190" class="bt app">あなたのアプリ</text><text x="165" y="226" class="bs">Python / JS / Rust …</text><text x="165" y="300" class="bn">片方だけでも</text><text x="165" y="330" class="bn">両方でもOK</text><rect x="690" y="20" width="390" height="140" class="bx "/><text x="885.0" y="86.0" class="bt ">Lightningノード</text><text x="885.0" y="120.0" class="bs">LND / Core Lightning</text><rect x="690" y="250" width="390" height="140" class="bx "/><text x="885.0" y="316.0" class="bt ">Bitcoinノード</text><text x="885.0" y="350.0" class="bs">Bitcoin Core など</text><line x1="885.0" y1="160" x2="885.0" y2="250" class="dep"/><text x="903.0" y="200" class="dl">ブロック・取引を</text><text x="903.0" y="228" class="dl">Bitcoinノードに聞く</text><rect x="1200" y="20" width="360" height="140" class="bx netw"/><text x="1380.0" y="86.0" class="bt netw">Lightningネットワーク</text><text x="1380.0" y="120.0" class="bs">チャネルのつながり</text><rect x="1200" y="250" width="360" height="140" class="bx netw"/><text x="1380.0" y="316.0" class="bt netw">Bitcoinネットワーク</text><text x="1380.0" y="350.0" class="bs">regtest / testnet3 / mainnet</text><line x1="1080" y1="90" x2="1200" y2="90" class="p2p"/><text x="1140.0" y="78" class="pl">P2P</text><line x1="1080" y1="320" x2="1200" y2="320" class="p2p"/><text x="1140.0" y="308" class="pl">P2P</text><path d="M330 120 L 684 90" class="api" marker-end="url(#brA)"/><path d="M330 290 L 684 320" class="api" marker-end="url(#brA)"/><text x="505" y="84" class="al">REST / gRPC</text><text x="505" y="350" class="al">JSON-RPC</text></svg></div>
-    <ul class="notes cols reveal d3 low2">
-      <li><b>Bitcoin Core</b>：JSON-RPCでブロック・取引・ウォレットを操作する</li>
-      <li><b>LND</b>：REST / gRPCでチャネル・invoice・支払いを操作する（macaroonで権限管理）</li>
-      <li><b>このあと</b>：下の層から順に部品を1つずつ紹介する</li>
-    </ul>
-
   </div>
 </section>
 
