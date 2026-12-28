@@ -1356,7 +1356,7 @@ body.editing [contenteditable="true"]:focus { outline: 2px solid var(--crimson);
   <div class="body">
     <p class="kicker reveal d1">1.5 — Today's route<span class="jp">今日の流れ</span></p>
     <h2 class="reveal d1">ローカルから<em>本格的なアプリ開発</em>へ</h2>
-    <div class="route reveal d2"><div class="stop"><div class="pin">2</div><h3>Bitcoin・<br>Lightning超概要</h3><ul class="sl"><li>ブロック・取引</li><li>鍵とアドレス</li><li>チャネル・HTLC</li><li>invoice・テスト網</li></ul></div><div class="stop hot"><div class="pin">①</div><h3>ハンズオン①<br><small>regtestでAIとレジ</small></h3><ul class="sl"><li>Polarで環境を作る</li><li>採掘と送金</li><li>チャネルとinvoice</li><li>AIでBTCPayレジ</li></ul></div><div class="stop"><div class="pin">3</div><h3>開発に使う<br>ソフトウェア紹介</h3><ul class="sl"><li>Bitcoinノード</li><li>Lightningノード</li><li>BTCPay・LNbits</li><li>BDK・LNURL</li><li>Nostr・Cashu</li></ul></div><div class="stop hot"><div class="pin">②</div><h3>ハンズオン②<br><small>LNbitsでお年玉</small></h3><ul class="sl"><li>AIでお年玉アプリ</li><li>satsを配るしくみ</li><li>余裕があればtestnet3</li></ul></div><div class="stop"><div class="pin">4</div><h3>アプリ開発実例<br>＆本格的な開発へ</h3><ul class="sl"><li>アプリの実例</li><li>Nix・システム構成</li></ul></div><div class="stop"><div class="pin">5</div><h3>まとめと<br>次の一歩</h3><ul class="sl"><li>AIに頼む4項目</li><li>必読書と次の一歩</li></ul></div></div>
+    <div class="route reveal d2"><div class="stop"><div class="pin">2</div><h3>Bitcoin・<br>Lightning超概要</h3><ul class="sl"><li>ブロック・取引</li><li>鍵とアドレス</li><li>チャネル・HTLC</li><li>invoice・テスト網</li></ul></div><div class="stop hot"><div class="pin">①</div><h3>ハンズオン①<br><small>regtestでAIとレジ</small></h3><ul class="sl"><li>Polarで環境を作る</li><li>採掘と送金</li><li>チャネルとinvoice</li><li>AIでBTCPayレジ</li></ul></div><div class="stop"><div class="pin">3</div><h3>開発に使う<br>ソフトウェア紹介</h3><ul class="sl"><li>Bitcoinノード</li><li>Lightningノード</li><li>BTCPay・LNbits</li><li>BDK・LNURL</li><li>Nostr・Cashu</li></ul></div><div class="stop hot"><div class="pin">②</div><h3>ハンズオン②<br><small>LNbitsでお年玉</small></h3><ul class="sl"><li>AIでお年玉アプリ</li><li>satsを配るしくみ</li><li>余裕があればtestnet3</li></ul></div><div class="stop"><div class="pin">4</div><h3>アプリ開発実例<br>＆本格的な開発へ</h3><ul class="sl"><li>構成の実例</li><li>Nix・システム構成</li></ul></div><div class="stop"><div class="pin">5</div><h3>まとめと<br>次の一歩</h3><ul class="sl"><li>AIに頼む4項目</li><li>必読書と次の一歩</li></ul></div></div>
     <div class="route-note reveal d3"><span>自分だけの環境（regtest）</span><span class="arrow"></span><span>本格的なアプリ開発（mainnet）</span></div>
     <p class="route-tip reveal d4"><b>今のうちに</b>Polarのインストールを始めておいてください。第2部のあとすぐに使います。</p>
   </div>
@@ -1672,22 +1672,6 @@ body.editing [contenteditable="true"]:focus { outline: 2px solid var(--crimson);
         <tr><th>今日</th><td class="hl tag">ハンズオン①</td><td>—</td><td class="hl tag">ハンズオン②</td><td>—</td></tr>
       </tbody>
     </table>
-  </div>
-</section>
-
-<!-- 20 BRIDGE TO PART 3 -->
-<section class="slide" data-section="第2部　超概要 — まとめ">
-  <div class="frame"></div>
-  <header class="masthead"><span>第2部　超概要 — まとめ</span><span class="folio"></span></header>
-  <div class="body">
-    <p class="kicker reveal d1">Next — Hands-on<span class="jp">次はハンズオン①</span></p>
-    <h2 class="sm reveal d1">アプリから見えるのは<em>RPCとAPI</em>だけ。</h2>
-    <div class="bridge-wrap reveal d2"><svg viewBox="0 0 1560 410" class="bridge" role="img" aria-label="アプリがLightningノードとBitcoinノードのAPIを呼ぶ図"><defs><marker id="brA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#c41e3a"/></marker></defs><rect x="0" y="40" width="330" height="330" class="bx app"/><text x="165" y="190" class="bt app">あなたのアプリ</text><text x="165" y="226" class="bs">Python / JS / Rust …</text><text x="165" y="300" class="bn">片方だけでも</text><text x="165" y="330" class="bn">両方でもOK</text><rect x="690" y="20" width="390" height="140" class="bx "/><text x="885.0" y="86.0" class="bt ">Lightningノード</text><text x="885.0" y="120.0" class="bs">LND / Core Lightning</text><rect x="690" y="250" width="390" height="140" class="bx "/><text x="885.0" y="316.0" class="bt ">Bitcoinノード</text><text x="885.0" y="350.0" class="bs">Bitcoin Core など</text><line x1="885.0" y1="160" x2="885.0" y2="250" class="dep"/><text x="903.0" y="200" class="dl">ブロック・取引を</text><text x="903.0" y="228" class="dl">Bitcoinノードに聞く</text><rect x="1200" y="20" width="360" height="140" class="bx netw"/><text x="1380.0" y="86.0" class="bt netw">Lightningネットワーク</text><text x="1380.0" y="120.0" class="bs">チャネルのつながり</text><rect x="1200" y="250" width="360" height="140" class="bx netw"/><text x="1380.0" y="316.0" class="bt netw">Bitcoinネットワーク</text><text x="1380.0" y="350.0" class="bs">regtest / testnet4 / mainnet</text><line x1="1080" y1="90" x2="1200" y2="90" class="p2p"/><text x="1140.0" y="78" class="pl">P2P</text><line x1="1080" y1="320" x2="1200" y2="320" class="p2p"/><text x="1140.0" y="308" class="pl">P2P</text><path d="M330 120 L 684 90" class="api" marker-end="url(#brA)"/><path d="M330 290 L 684 320" class="api" marker-end="url(#brA)"/><text x="505" y="84" class="al">REST / gRPC</text><text x="505" y="350" class="al">JSON-RPC</text></svg></div>
-    <ul class="notes cols reveal d3 low2">
-      <li><b>Bitcoin Core</b>：JSON-RPCでブロック・取引・ウォレットを操作する</li>
-      <li><b>LND</b>：REST / gRPCでチャネル・invoice・支払いを操作する（macaroonで権限管理）</li>
-      <li><b>ハンズオン①へ</b>：まずは手元のPolarでBitcoin CoreとLNDを実際に動かす</li>
-    </ul>
   </div>
 </section>
 
@@ -2255,6 +2239,22 @@ Tokyo Bitcoin Base のカフェ「cafe3104」のメニューを、Lightning で�
   <div class="frame"></div>
   <header class="masthead"><span>第3部　ソフトウェアの全体像</span><span class="folio"></span></header>
   <div class="body">
+    <p class="kicker reveal d1">3.2 — Interfaces<span class="jp">アプリとノードのつなぎ方</span></p>
+    <h2 class="sm reveal d1">アプリから見えるのは<em>RPCとAPI</em>だけ。</h2>
+    <div class="bridge-wrap reveal d2"><svg viewBox="0 0 1560 410" class="bridge" role="img" aria-label="アプリがLightningノードとBitcoinノードのAPIを呼ぶ図"><defs><marker id="brA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#c41e3a"/></marker></defs><rect x="0" y="40" width="330" height="330" class="bx app"/><text x="165" y="190" class="bt app">あなたのアプリ</text><text x="165" y="226" class="bs">Python / JS / Rust …</text><text x="165" y="300" class="bn">片方だけでも</text><text x="165" y="330" class="bn">両方でもOK</text><rect x="690" y="20" width="390" height="140" class="bx "/><text x="885.0" y="86.0" class="bt ">Lightningノード</text><text x="885.0" y="120.0" class="bs">LND / Core Lightning</text><rect x="690" y="250" width="390" height="140" class="bx "/><text x="885.0" y="316.0" class="bt ">Bitcoinノード</text><text x="885.0" y="350.0" class="bs">Bitcoin Core など</text><line x1="885.0" y1="160" x2="885.0" y2="250" class="dep"/><text x="903.0" y="200" class="dl">ブロック・取引を</text><text x="903.0" y="228" class="dl">Bitcoinノードに聞く</text><rect x="1200" y="20" width="360" height="140" class="bx netw"/><text x="1380.0" y="86.0" class="bt netw">Lightningネットワーク</text><text x="1380.0" y="120.0" class="bs">チャネルのつながり</text><rect x="1200" y="250" width="360" height="140" class="bx netw"/><text x="1380.0" y="316.0" class="bt netw">Bitcoinネットワーク</text><text x="1380.0" y="350.0" class="bs">regtest / testnet3 / mainnet</text><line x1="1080" y1="90" x2="1200" y2="90" class="p2p"/><text x="1140.0" y="78" class="pl">P2P</text><line x1="1080" y1="320" x2="1200" y2="320" class="p2p"/><text x="1140.0" y="308" class="pl">P2P</text><path d="M330 120 L 684 90" class="api" marker-end="url(#brA)"/><path d="M330 290 L 684 320" class="api" marker-end="url(#brA)"/><text x="505" y="84" class="al">REST / gRPC</text><text x="505" y="350" class="al">JSON-RPC</text></svg></div>
+    <ul class="notes cols reveal d3 low2">
+      <li><b>Bitcoin Core</b>：JSON-RPCでブロック・取引・ウォレットを操作する</li>
+      <li><b>LND</b>：REST / gRPCでチャネル・invoice・支払いを操作する（macaroonで権限管理）</li>
+      <li><b>このあと</b>：下の層から順に部品を1つずつ紹介する</li>
+    </ul>
+
+  </div>
+</section>
+
+<section class="slide " data-section="第3部　ソフトウェアの全体像">
+  <div class="frame"></div>
+  <header class="masthead"><span>第3部　ソフトウェアの全体像</span><span class="folio"></span></header>
+  <div class="body">
     <p class="kicker reveal d1">3.3 — Bitcoin nodes<span class="jp">Bitcoinノード</span></p>
     <h2 class="sm reveal d1">台帳を検証して保持する<em>すべての土台</em>。</h2>
     <div class="reveal d2"><table class="rules dense compact tight btn"><thead><tr><th></th><th>Bitcoin Core</th><th>btcd</th></tr></thead><tbody><tr><th>種類・言語</th><td>フルノード（C++）</td><td>フルノード（Go）</td></tr><tr><th>特徴</th><td>標準となる実装。bitcoind / bitcoin-cli</td><td>LNDのバックエンドにも使える</td></tr><tr><th>アプリから</th><td>JSON-RPC / ZMQ</td><td>JSON-RPC（WebSocket通知）</td></tr><tr><th>ストレージ</th><td>約775GB（2026年10月）・年80GB前後増 <b>2TB SSD推奨</b></td><td>全ブロックを保存 → <b>2TB SSD</b>が目安</td></tr><tr><th>prune</th><td><span class="mono">prune=550</span> で約10〜13GB</td><td>v0.24〜 <span class="mono">--prune</span></td></tr><tr><th>メモリ</th><td>4GBで動作・8GB以上が快適</td><td>—</td></tr></tbody></table></div>
@@ -2294,6 +2294,24 @@ Tokyo Bitcoin Base のカフェ「cafe3104」のメニューを、Lightning で�
         <div class="fv btcn">Bitcoinノード<span>Bitcoin Core</span></div>
       </div></figure>
       <ul class="notes reveal d3"><li><b>何ができる？</b>：ブロック・取引・アドレスを検索して見る。手数料の目安もわかる</li><li><b>mempool.space</b>：mainnet / testnet3 / testnet4 / signet に対応。自分でホストもできる</li><li><b>API</b>：取引の取得や手数料の目安をアプリから読める</li><li><b>今日</b>：第2部のデモとハンズオン②の入金確認で使う</li></ul>
+    </div>
+
+  </div>
+</section>
+
+<section class="slide " data-section="第3部　ソフトウェアの全体像">
+  <div class="frame"></div>
+  <header class="masthead"><span>第3部　ソフトウェアの全体像</span><span class="folio"></span></header>
+  <div class="body">
+    <p class="kicker reveal d1">3.4 — Electrum<span class="jp">Electrumサーバー</span></p>
+    <h2 class="sm reveal d1">ウォレットが<em>残高と履歴</em>を聞きに行くサーバー。</h2>
+    <div class="split">
+      <figure class="fig reveal d2"><div class="flowv">
+        <div class="fvrow"><div class="fv app">スマホのウォレット<span>Blockstream app など</span></div><div class="fv app">PCのウォレット<span>Electrum / Sparrow / BDK</span></div></div><div class="fva">Electrumプロトコル</div>
+        <div class="fv hot">Electrumサーバー<span>Electrs / Fulcrum / ElectrumX</span></div><div class="fva">RPC</div>
+        <div class="fv btcn">Bitcoinノード<span>Bitcoin Core</span></div>
+      </div></figure>
+      <ul class="notes reveal d3"><li><b>何をする？</b>：アドレスごとの残高と取引履歴を索引してウォレットにすぐ返す。Bitcoin Coreだけでは任意のアドレスを検索できない</li><li><b>名前の由来</b>：Electrumウォレットが使う通信方式。今は多くのウォレットやBDKが使う</li><li><b>自分のサーバー</b>：公開サーバーに自分のアドレスを知られずに済む。Umbrelなどにもアプリがある</li><li><b>今日</b>：紹介のみ。Blockstream appは標準のサーバーのまま使う</li></ul>
     </div>
 
   </div>
@@ -2736,27 +2754,7 @@ LNbits を使って、Lightningの「お年玉アプリ」を作ってくださ�
   <div class="frame"></div>
   <header class="masthead"><span>ハンズオン②　LNbitsでお年玉</span><span class="folio"></span></header>
   <div class="body">
-    <p class="kicker reveal d1">T-4 — Check<span class="jp">動いたら確かめる</span></p>
-    <h2 class="sm reveal d1">AIの報告ではなく<em>残高</em>で確かめる。</h2>
-    <div class="split even">
-      <ol class="checks reveal d2">
-        <li>setup.js を2回実行して2回とも成功する<span>済んでいる手順は飛ばされる</span></li>
-        <li>ポチ袋を開けて「bobで受け取る」を押す<span>画面のログでLNURL-withdrawの4手順を見る</span></li>
-        <li>bobの残高が当たった金額だけ増える<span>Polarのbobの画面で確認</span></li>
-        <li>お年玉ウォレットの残高が同じだけ減る<span>LNbitsのAPIで確認</span></li>
-      </ol>
-      <div class="reveal d3"><p class="ch">コードで確かめるところ</p><ul class="notes"><li><b>鍵の置き場所</b>：Admin keyとmacaroonがブラウザに出ていないか（開発者ツールで見る）</li><li><b>抽選の場所</b>：金額をサーバーが決めているか</li><li><b>使い回し</b>：同じポチ袋をもう一度開けられないか</li></ul></div>
-    </div>
-    <div class="devnote reveal d4"><div class="label">発展<i>customize</i></div><p>早くできた方は<span class="em">演出や確率のカスタマイズ</span>に挑戦してください。</p></div>
-
-  </div>
-</section>
-
-<section class="slide " data-section="ハンズオン②　LNbitsでお年玉">
-  <div class="frame"></div>
-  <header class="masthead"><span>ハンズオン②　LNbitsでお年玉</span><span class="folio"></span></header>
-  <div class="body">
-    <p class="kicker reveal d1">T-5 — Close<span class="jp">さいごに：チャネルを閉じる（CLI）</span></p>
+    <p class="kicker reveal d1">T-4 — Close<span class="jp">さいごに：チャネルを閉じる（CLI）</span></p>
     <h2 class="sm reveal d1">regtestの最後に<em>チャネルをCLIで閉じる</em>。</h2>
     <div class="ho withshot cright">
       <div class="hl"><ul class="notes reveal d2"><li><b>チャネルを探す</b>：aliceで <span class="mono">listchannels</span>。<span class="mono">channel_point</span>（txid:番号）を控える</li><li><b>閉じる</b>：<span class="mono">closechannel</span> で協調閉鎖。閉鎖のトランザクションがmempoolに入る</li><li><b>採掘する</b>：Polarの「マイニング」で数ブロック掘ると承認される</li><li><b>結果を見る</b>：最後の残高どおりにaliceとbobのオンチェーン残高へ戻る</li></ul></div>
@@ -2811,13 +2809,7 @@ LNbits を使って、Lightningの「お年玉アプリ」を作ってくださ�
   <div class="body">
     <p class="kicker reveal d1">X-3 — Receive<span class="jp">アプリを入れて受け取る</span><span class="xbadge">時間に余裕があれば</span></p>
     <h2 class="sm reveal d1">スマホで作って<em>tb1アドレス</em>で受け取る。</h2>
-    <div class="steps4 reveal d2">
-      <div class="s4"><p class="sn">1</p><b>アプリを入れる</b><span>App Store / Google Play で<br>「Blockstream」を検索</span></div>
-      <div class="s4"><p class="sn">2</p><b>testnetを有効にする</b><span>「⋯」→ App Settings<br>「Enable testnet」をオン</span></div>
-      <div class="s4"><p class="sn">3</p><b>ウォレットを作る</b><span>Testnetのウォレットを作り<br>頭が <span class="mono">tb1</span> か確認</span></div>
-      <div class="s4 hot"><p class="sn">4</p><b>受け取って確かめる</b><span>受け取ったら<br><span class="mono">mempool.space/testnet</span><br>でアドレスを検索</span></div>
-    </div>
-    <ul class="notes cols reveal d3 lowered"><li><b>testnet3のコイン</b>：入手しにくいので講師のウォレットから配る</li><li><b>coinfaucet.eu</b>：IPアドレスごとの制限あり</li><li><b>受け取れなかったら</b>：講師のウォレットから送ります</li></ul>
+    <div class="inst2 reveal d2"><div><p class="ih">手順</p><ol class="isteps"><li><b>アプリを入れる</b><ul><li>App Store / Google Play で「Blockstream」を検索してインストール</li><li>旧名は Green。前のページのQRからも開ける</li></ul></li><li><b>testnetを有効にする</b><ul><li>右上の「⋯」→ App Settings を開く</li><li>「Enable testnet」をオンにする</li></ul></li><li><b>Testnetのウォレットを作る</b><ul><li>ウォレットを作るときにネットワークで Testnet を選ぶ</li><li>表示されたリカバリーフレーズを控える</li></ul></li><li><b>アドレスを出して受け取る</b><ul><li>「受け取る」でアドレスを表示し、頭が <code>tb1</code> か確かめる</li><li>届いたら <code>mempool.space/testnet</code> でアドレスを検索する</li></ul></li></ol></div><div><p class="ih">つまずいたら</p><ul class="itips"><li><b>Testnetが選べない</b>：App Settingsで「Enable testnet」がオンか確かめる</li><li><b>コインがない</b>：testnet3のコインは入手しにくいので講師のウォレットから送ります</li><li><b>coinfaucet.eu</b>：IPアドレスごとの制限あり。会場は全員同じIPなので注意</li><li><b>アドレスの頭</b>：<code>bc1</code> は本番用。<code>tb1</code> 以外には送らない</li></ul></div></div>
 
   </div>
 </section>
@@ -2848,7 +2840,7 @@ LNbits を使って、Lightningの「お年玉アプリ」を作ってくださ�
     <p class="kicker reveal d1">X-5 — Migrate<span class="jp">お年玉アプリをtestnet3に移す</span><span class="xbadge">時間に余裕があれば</span></p>
     <h2 class="sm reveal d1">プロンプトの<em>前提</em>を書き換えてAIに移させる。</h2>
     <div class="reveal d2"><table class="rules dense compact"><thead><tr><th>変えるところ</th><th>regtest（Polar）</th><th>testnet3</th></tr></thead><tbody><tr><th>ネットワーク</th><td>regtest</td><td>testnet3</td></tr><tr><th>LNbitsの資金の出どころ</th><td>aliceのLND</td><td>講師のLND（testnet3）</td></tr><tr><th>受け取る側</th><td>サーバーがbobの代わりに受け取る</td><td>スマホのLightningウォレットでQRを読む</td></tr><tr><th>確認する場所</th><td>Polarの画面</td><td>mempool.space/testnet</td></tr><tr><th>アプリが読むAPI</th><td>Polarのノード</td><td><span class="mono">mempool.space/testnet/api</span></td></tr></tbody></table></div>
-    <ul class="notes cols two reveal d3 x5n"><li><b>プロンプトで変えるのは「前提」と「完成の条件」</b>：作るものと守ることはそのまま使える</li><li><b>接続先の値</b>：講師のLNDのアドレス・macaroon・証明書は当日配布する</li></ul>
+    <ul class="notes cols two reveal d3 x5n"><li><b>プロンプトで変えるのは「前提」と「完成の条件」</b>：作るものと守ることはそのまま使える</li></ul>
 
   </div>
 </section>
@@ -2861,58 +2853,14 @@ LNbits を使って、Lightningの「お年玉アプリ」を作ってくださ�
   <div class="num reveal d1">04</div>
   <p class="part reveal d2">PART FOUR</p>
   <h2 class="reveal d2">アプリ開発実例 &amp; 本格的な開発へ</h2>
-  <p class="latin-sub reveal d3">Apps by vibe coders, then going further</p>
+  <p class="latin-sub reveal d3">Nix, real-world setups, then going further</p>
 </section>
 
 <section class="slide " data-section="第4部　アプリ開発実例 &amp; 本格的な開発へ">
   <div class="frame"></div>
   <header class="masthead"><span>第4部　アプリ開発実例 &amp; 本格的な開発へ</span><span class="folio"></span></header>
   <div class="body">
-    <p class="kicker reveal d1">4.1 — Vibe coder<span class="jp">バイブコーディング実践者</span></p>
-    <div class="pr reveal d2">
-      <div class="pr-prof">
-        <!-- Icon slot: replace with <img class="pr-icon" src="img/pr1-icon.png"> -->
-        <div class="ph pr-icon" data-slot="pr1-icon">アイコン</div>
-        <p class="pr-name">［未定］</p>
-        <dl class="pr-dl">
-          <dt>X</dt><dd class="mono">@［アカウント］</dd>
-          <dt>Nostr</dt><dd class="mono">npub1［…］</dd>
-          <dt>エンジニア実務経験</dt><dd>［◯年 ／ なし］</dd>
-        </dl>
-      </div>
-      <div class="pr-main">
-        <p class="pr-h">作ったもの</p>
-        <div class="pr-apps"><div class="pr-app">
-          <!-- Thumbnail slot: replace with <img class="pr-thumb" src="img/pr1-app1.png"> -->
-          <div class="ph pr-thumb" data-slot="pr1-app1">サムネイル</div>
-          <p class="pr-title">［作品1のタイトル］</p>
-          <p class="pr-desc">［概要：何ができるアプリか・使った技術など］</p>
-          <div class="pr-link"><span class="mono">［リンク］</span><div class="ph pr-qr" data-qr="pr1-app1">QR</div></div>
-        </div><div class="pr-app">
-          <!-- Thumbnail slot: replace with <img class="pr-thumb" src="img/pr1-app2.png"> -->
-          <div class="ph pr-thumb" data-slot="pr1-app2">サムネイル</div>
-          <p class="pr-title">［作品2のタイトル］</p>
-          <p class="pr-desc">［概要：何ができるアプリか・使った技術など］</p>
-          <div class="pr-link"><span class="mono">［リンク］</span><div class="ph pr-qr" data-qr="pr1-app2">QR</div></div>
-        </div><div class="pr-app">
-          <!-- Thumbnail slot: replace with <img class="pr-thumb" src="img/pr1-app3.png"> -->
-          <div class="ph pr-thumb" data-slot="pr1-app3">サムネイル</div>
-          <p class="pr-title">［作品3のタイトル］</p>
-          <p class="pr-desc">［概要：何ができるアプリか・使った技術など］</p>
-          <div class="pr-link"><span class="mono">［リンク］</span><div class="ph pr-qr" data-qr="pr1-app3">QR</div></div>
-        </div></div>
-      </div>
-    </div>
-    <div class="pr-tips reveal d3"><p class="pr-h">プロンプトのコツ</p><p class="pr-tip">［プロンプトのコツ：ご本人に書いてもらう長めの文章。AIへの頼み方・うまくいった工夫・失敗から学んだことなど。3〜4行ほどを想定しています。］</p></div>
-
-  </div>
-</section>
-
-<section class="slide " data-section="第4部　アプリ開発実例 &amp; 本格的な開発へ">
-  <div class="frame"></div>
-  <header class="masthead"><span>第4部　アプリ開発実例 &amp; 本格的な開発へ</span><span class="folio"></span></header>
-  <div class="body">
-    <p class="kicker reveal d1">4.2 — Nix<span class="jp">再現できる環境</span></p>
+    <p class="kicker reveal d1">4.1 — Nix<span class="jp">再現できる環境</span></p>
     <div class="tool">
       <div class="tl reveal d2">
         <p class="catl">開発・運用ツール</p>
@@ -2934,7 +2882,7 @@ services.lnd.enable = true;</pre></div><div class="cell relcell"><h4>ノード�
   <div class="frame"></div>
   <header class="masthead"><span>第4部　アプリ開発実例 &amp; 本格的な開発へ</span><span class="folio"></span></header>
   <div class="body">
-    <p class="kicker reveal d1">4.3 — Nix in practice<span class="jp">Nixでできること</span></p>
+    <p class="kicker reveal d1">4.2 — Nix in practice<span class="jp">Nixでできること</span></p>
     <h2 class="sm reveal d1">スクリプトだけで<em>Alice・Bobのノード</em>が立つ。</h2>
     <div class="split even">
       <div class="reveal d2"><table class="rules dense compact nixmap"><thead><tr><th>ハンズオン①（Polarで手作業）</th><th>Nix＋スクリプト</th></tr></thead><tbody><tr><th>ノードを置いて起動</th><td><span class="mono">up</span>：bitcoind と Alice・Bob のLND</td></tr><tr><th>採掘して入金</th><td><span class="mono">fund</span>：採掘してそれぞれに入金</td></tr><tr><th>チャネルを開く</th><td><span class="mono">channel</span>：Alice → Bob</td></tr><tr><th>invoiceを発行して払う</th><td><span class="mono">pay</span>：Bobが請求してAliceが支払う</td></tr></tbody></table></div>
@@ -2958,7 +2906,7 @@ devShells.default = pkgs.mkShell {
   <div class="frame"></div>
   <header class="masthead"><span>第4部　アプリ開発実例 &amp; 本格的な開発へ</span><span class="folio"></span></header>
   <div class="body">
-    <p class="kicker reveal d1">4.4 — Architecture<span class="jp">ECサイトのBitcoin決済</span></p>
+    <p class="kicker reveal d1">4.3 — Architecture<span class="jp">ECサイトのBitcoin決済</span></p>
     <h2 class="sm reveal d1">ECサイトは<em>APIとWebhook</em>だけを扱う。</h2>
     <div class="arch-wrap reveal d2"><svg viewBox="0 0 1560 500" class="arch" role="img" aria-label="ECサイトのBitcoin決済の構成図"><defs><marker id="arA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#c41e3a"/></marker><marker id="arAk" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1a1a1a"/></marker></defs><rect x="0" y="150" width="300" height="160" class="bx usr"/><g class="pp" transform="translate(120.0,164) scale(0.95)"><path d="M8 62 C8 42 19 35 32 35 C45 35 56 42 56 62 Z"/><circle cx="32" cy="19" r="12"/></g><text x="150.0" y="258" class="bt">購入者</text><text x="150.0" y="288" class="bs">スマホのウォレット</text><rect x="520" y="0" width="360" height="110" class="bx "/><text x="700.0" y="51.0" class="bt ">ECサイト</text><text x="700.0" y="83.0" class="bs">あなたのアプリ</text><rect x="520" y="200" width="360" height="130" class="bx hot"/><text x="700.0" y="261.0" class="bt hot">BTCPay Server</text><text x="700.0" y="293.0" class="bs">請求書・支払いページ・入金検知</text><rect x="1060" y="190" width="500" height="70" class="bx "/><text x="1310.0" y="235.0" class="bt ">Lightningノード（LND）</text><rect x="1060" y="300" width="500" height="70" class="bx "/><text x="1310.0" y="345.0" class="bt ">Bitcoinノード（Bitcoin Core）</text><rect x="1060" y="420" width="500" height="70" class="bx netw"/><text x="1310.0" y="465.0" class="bt netw">Bitcoin / Lightningネットワーク</text><path d="M1310 260 V 300" class="dep"/><path d="M1310 370 V 420" class="p2p"/><path d="M300 190 L 514 70" class="api" marker-end="url(#arA)"/><circle cx="266" cy="30" r="16" class="no"/><text x="266" y="37" class="nt">1</text><text x="290" y="38" class="sl" text-anchor="start">注文して</text><text x="290" y="66" class="sl" text-anchor="start">「Bitcoinで払う」</text><path d="M640 110 V 194" class="api" marker-end="url(#arA)"/><circle cx="608" cy="150" r="16" class="no"/><text x="608" y="157" class="nt">2</text><text x="584" y="144" class="sl" text-anchor="end">APIで</text><text x="584" y="172" class="sl" text-anchor="end">請求書を作成</text><path d="M770 200 V 116" class="api" marker-end="url(#arA)"/><circle cx="802" cy="150" r="16" class="no"/><text x="802" y="157" class="nt">6</text><text x="826" y="144" class="sl" text-anchor="start">Webhook：支払い完了</text><text x="826" y="172" class="sl" text-anchor="start">→ 発送する</text><path d="M520 300 L 306 290" class="api" marker-end="url(#arA)"/><circle cx="346" cy="330" r="16" class="no"/><text x="346" y="337" class="nt">3</text><text x="370" y="338" class="sl" text-anchor="start">支払いページ</text><text x="370" y="366" class="sl" text-anchor="start">（QR）</text><path d="M150 310 V 455 H 1054" class="api" marker-end="url(#arAk)"/><circle cx="346" cy="440" r="16" class="no"/><text x="346" y="447" class="nt">4</text><text x="370" y="448" class="sl" text-anchor="start">ウォレットで支払う（オンチェーン / Lightning）</text><path d="M1060 225 L 886 245" class="api" marker-end="url(#arA)"/><path d="M1060 335 L 886 300" class="api" marker-end="url(#arA)"/><circle cx="956" cy="290" r="16" class="no"/><text x="956" y="297" class="nt">5</text><text x="980" y="288" class="sl" text-anchor="start">入金を</text><text x="980" y="316" class="sl" text-anchor="start">検知</text></svg></div>
     <div class="devnote reveal d3"><div class="label">ポイント<i>key idea</i></div><p>鍵もノードもBTCPay側。ECサイトは<span class="em">請求書を作って完了通知を受けるだけ</span>。</p></div>
@@ -2970,7 +2918,7 @@ devShells.default = pkgs.mkShell {
   <div class="frame"></div>
   <header class="masthead"><span>第4部　アプリ開発実例 &amp; 本格的な開発へ</span><span class="folio"></span></header>
   <div class="body">
-    <p class="kicker reveal d1">4.5 — Architecture<span class="jp">投げ銭・Zapサービス</span></p>
+    <p class="kicker reveal d1">4.4 — Architecture<span class="jp">投げ銭・Zapサービス</span></p>
     <h2 class="sm reveal d1">公開された仕様で<em>どのアプリ同士もつながる</em>。</h2>
     <div class="arch-wrap reveal d2"><svg viewBox="0 0 1560 500" class="arch" role="img" aria-label="Nostr Zap（投げ銭）サービスの構成図"><defs><marker id="arZ" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#c41e3a"/></marker><marker id="arZk" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1a1a1a"/></marker></defs><rect x="0" y="150" width="330" height="160" class="bx usr"/><g class="pp" transform="translate(135.0,164) scale(0.95)"><path d="M8 62 C8 42 19 35 32 35 C45 35 56 42 56 62 Z"/><circle cx="32" cy="19" r="12"/></g><text x="165.0" y="258" class="bt">送る人</text><text x="165.0" y="288" class="bs">Nostrクライアント＋ウォレット</text><rect x="0" y="400" width="330" height="90" class="bx netw"/><text x="165.0" y="455.0" class="bt netw">Lightningネットワーク</text><rect x="600" y="0" width="340" height="100" class="bx "/><text x="770.0" y="46.0" class="bt ">Nostrリレー</text><text x="770.0" y="78.0" class="bs">イベントの置き場</text><rect x="600" y="190" width="340" height="130" class="bx hot"/><text x="770.0" y="251.0" class="bt hot">LNbits</text><text x="770.0" y="283.0" class="bs">Lightning Address / LNURL-pay</text><rect x="600" y="370" width="340" height="55" class="bx sm"/><text x="770.0" y="407.5" class="bt sm">Lightningノード（LND）</text><rect x="600" y="440" width="340" height="55" class="bx sm"/><text x="770.0" y="477.5" class="bt sm">Bitcoinノード</text><rect x="1200" y="190" width="360" height="130" class="bx "/><text x="1380.0" y="251.0" class="bt ">受け取る人</text><text x="1380.0" y="283.0" class="bs">alice@example.com</text><path d="M770 425 V 440" class="dep"/><path d="M330 445 L 600 398" class="p2p"/><path d="M600 60 L 276 150" class="api" marker-end="url(#arZk)"/><circle cx="26" cy="22" r="16" class="no"/><text x="26" y="29" class="nt">1</text><text x="50" y="30" class="sl" text-anchor="start">プロフィールの</text><text x="50" y="58" class="sl" text-anchor="start">Lightning Addressを読む</text><path d="M330 240 L 594 240" class="api" marker-end="url(#arZ)"/><circle cx="368" cy="278" r="16" class="no"/><text x="368" y="285" class="nt">2</text><text x="392" y="286" class="sl" text-anchor="start">invoiceを要求</text><text x="392" y="314" class="sl" text-anchor="start">（zap request付き）</text><path d="M770 320 V 364" class="api" marker-end="url(#arZ)"/><circle cx="806" cy="344" r="16" class="no"/><text x="806" y="351" class="nt">3</text><text x="830" y="352" class="sl" text-anchor="start">invoice発行</text><path d="M165 310 V 394" class="api" marker-end="url(#arZk)"/><circle cx="201" cy="352" r="16" class="no"/><text x="201" y="359" class="nt">4</text><text x="225" y="360" class="sl" text-anchor="start">支払う</text><path d="M860 190 V 106" class="api" marker-end="url(#arZ)"/><circle cx="896" cy="148" r="16" class="no"/><text x="896" y="155" class="nt">5</text><text x="920" y="156" class="sl" text-anchor="start">zap receipt（kind 9735）を投稿</text><circle cx="26" cy="104" r="16" class="no"/><text x="26" y="111" class="nt">6</text><text x="50" y="112" class="sl" text-anchor="start">リレーから受け取って⚡を表示</text><path d="M940 255 H 1200" class="p2p"/><text x="1070" y="242" class="pl">残高に入る</text></svg></div>
     <div class="devnote reveal d3"><div class="label">ポイント<i>key idea</i></div><p>LNURLとNIP-57の仕様どおりなら<span class="em">クライアントもサーバーも自由に選べる</span>。</p></div>
@@ -2982,7 +2930,7 @@ devShells.default = pkgs.mkShell {
   <div class="frame"></div>
   <header class="masthead"><span>第4部　アプリ開発実例 &amp; 本格的な開発へ</span><span class="folio"></span></header>
   <div class="body">
-    <p class="kicker reveal d1">4.6 — Next step<span class="jp">本格開発の次の一歩</span></p>
+    <p class="kicker reveal d1">4.5 — Next step<span class="jp">本格開発の次の一歩</span></p>
     <h2 class="sm reveal d1">本番へは<em>mainnetのノード</em>と<em>BTC</em>から。</h2>
     <div class="split even">
       <div class="reveal d2"><p class="ch">1. mainnetのノードを用意する</p>
@@ -3024,7 +2972,7 @@ devShells.default = pkgs.mkShell {
   <div class="body">
     <p class="kicker reveal d1">5.1 — Recap<span class="jp">今日やったこと</span></p>
     <h2 class="sm reveal d1">ローカルから<em>公開テスト網</em>まで来ました。</h2>
-    <div class="route reveal d2"><div class="stop"><div class="pin">2</div><h3>Bitcoin・<br>Lightning超概要</h3><ul class="sl"><li>送金1回が取引1件</li><li>確定は承認数</li><li>チャネルで送る</li><li>invoiceは使い捨て</li></ul></div><div class="stop hot"><div class="pin">①</div><h3>ハンズオン①<br><small>regtestでAIとレジ</small></h3><ul class="sl"><li>Bitcoin Coreを操作</li><li>LNDで支払い</li><li>AIでBTCPayレジ</li><li>権限は自分で決める</li></ul></div><div class="stop"><div class="pin">3</div><h3>開発に使う<br>ソフトウェア紹介</h3><ul class="sl"><li>ノードの上に部品</li><li>作りたいもので選ぶ</li><li>個人→本格サービス</li></ul></div><div class="stop hot"><div class="pin">②</div><h3>ハンズオン②<br><small>LNbitsでお年玉</small></h3><ul class="sl"><li>AIでお年玉アプリ</li><li>LNURL-withdraw</li><li>余裕があればtestnet3</li></ul></div><div class="stop"><div class="pin">4</div><h3>アプリ開発実例<br>＆本格的な開発へ</h3><ul class="sl"><li>アプリの実例</li><li>Nixと実際の構成</li></ul></div><div class="stop"><div class="pin">5</div><h3>まとめと<br>次の一歩</h3><ul class="sl"><li>4項目でAIに任せる</li><li>必読書で深める</li></ul></div>
+    <div class="route reveal d2"><div class="stop"><div class="pin">2</div><h3>Bitcoin・<br>Lightning超概要</h3><ul class="sl"><li>送金1回が取引1件</li><li>確定は承認数</li><li>チャネルで送る</li><li>invoiceは使い捨て</li></ul></div><div class="stop hot"><div class="pin">①</div><h3>ハンズオン①<br><small>regtestでAIとレジ</small></h3><ul class="sl"><li>Bitcoin Coreを操作</li><li>LNDで支払い</li><li>AIでBTCPayレジ</li><li>権限は自分で決める</li></ul></div><div class="stop"><div class="pin">3</div><h3>開発に使う<br>ソフトウェア紹介</h3><ul class="sl"><li>ノードの上に部品</li><li>作りたいもので選ぶ</li><li>個人→本格サービス</li></ul></div><div class="stop hot"><div class="pin">②</div><h3>ハンズオン②<br><small>LNbitsでお年玉</small></h3><ul class="sl"><li>AIでお年玉アプリ</li><li>LNURL-withdraw</li><li>余裕があればtestnet3</li></ul></div><div class="stop"><div class="pin">4</div><h3>アプリ開発実例<br>＆本格的な開発へ</h3><ul class="sl"><li>構成の実例</li><li>Nixと実際の構成</li></ul></div><div class="stop"><div class="pin">5</div><h3>まとめと<br>次の一歩</h3><ul class="sl"><li>4項目でAIに任せる</li><li>必読書で深める</li></ul></div>
     </div>
 
   </div>
@@ -3064,6 +3012,59 @@ devShells.default = pkgs.mkShell {
   <div class="ornament reveal d3"><span class="line"></span><span class="dot"></span></div>
   <p class="subtitle reveal d3">質問・感想はいつでもどうぞ。</p>
   <div class="colophon reveal d4"><span>講師　<span class="jpname">押川拓夢</span></span><span class="jpname">2026年12月29日</span></div>
+</section>
+
+<section class="slide divider" data-section="付録">
+  <div class="frame"></div>
+  <header class="masthead"><span>付録</span><span class="folio"></span></header>
+  <div class="num reveal d1">A</div>
+  <p class="part reveal d2">APPENDIX</p>
+  <h2 class="reveal d2">付録</h2>
+  <p class="latin-sub reveal d3">Not covered in the session</p>
+</section>
+
+<section class="slide " data-section="付録">
+  <div class="frame"></div>
+  <header class="masthead"><span>付録</span><span class="folio"></span></header>
+  <div class="body">
+    <p class="kicker reveal d1">A.1 — Vibe coder<span class="jp">バイブコーディング実践者</span></p>
+    <div class="pr reveal d2">
+      <div class="pr-prof">
+        <!-- Icon slot: replace with <img class="pr-icon" src="img/pr1-icon.png"> -->
+        <div class="ph pr-icon" data-slot="pr1-icon">アイコン</div>
+        <p class="pr-name">［未定］</p>
+        <dl class="pr-dl">
+          <dt>X</dt><dd class="mono">@［アカウント］</dd>
+          <dt>Nostr</dt><dd class="mono">npub1［…］</dd>
+          <dt>エンジニア実務経験</dt><dd>［◯年 ／ なし］</dd>
+        </dl>
+      </div>
+      <div class="pr-main">
+        <p class="pr-h">作ったもの</p>
+        <div class="pr-apps"><div class="pr-app">
+          <!-- Thumbnail slot: replace with <img class="pr-thumb" src="img/pr1-app1.png"> -->
+          <div class="ph pr-thumb" data-slot="pr1-app1">サムネイル</div>
+          <p class="pr-title">［作品1のタイトル］</p>
+          <p class="pr-desc">［概要：何ができるアプリか・使った技術など］</p>
+          <div class="pr-link"><span class="mono">［リンク］</span><div class="ph pr-qr" data-qr="pr1-app1">QR</div></div>
+        </div><div class="pr-app">
+          <!-- Thumbnail slot: replace with <img class="pr-thumb" src="img/pr1-app2.png"> -->
+          <div class="ph pr-thumb" data-slot="pr1-app2">サムネイル</div>
+          <p class="pr-title">［作品2のタイトル］</p>
+          <p class="pr-desc">［概要：何ができるアプリか・使った技術など］</p>
+          <div class="pr-link"><span class="mono">［リンク］</span><div class="ph pr-qr" data-qr="pr1-app2">QR</div></div>
+        </div><div class="pr-app">
+          <!-- Thumbnail slot: replace with <img class="pr-thumb" src="img/pr1-app3.png"> -->
+          <div class="ph pr-thumb" data-slot="pr1-app3">サムネイル</div>
+          <p class="pr-title">［作品3のタイトル］</p>
+          <p class="pr-desc">［概要：何ができるアプリか・使った技術など］</p>
+          <div class="pr-link"><span class="mono">［リンク］</span><div class="ph pr-qr" data-qr="pr1-app3">QR</div></div>
+        </div></div>
+      </div>
+    </div>
+    <div class="pr-tips reveal d3"><p class="pr-h">プロンプトのコツ</p><p class="pr-tip">［プロンプトのコツ：ご本人に書いてもらう長めの文章。AIへの頼み方・うまくいった工夫・失敗から学んだことなど。3〜4行ほどを想定しています。］</p></div>
+
+  </div>
 </section>
 
 </main>
