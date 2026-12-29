@@ -10,7 +10,6 @@ LNbits を使って、Lightningの「お年玉アプリ」を作ってくださ�
   （~/.polar/networks/ 以下。RPCのユーザーは polaruser / polarpass）
   ネットワークが複数あるときは、alice と bob が動いているものを使ってください。
 - Docker Desktop と Node.js は入っています。
-- macOS では 5000 番ポートを AirPlay が使っています。LNbits は 5001 番で公開してください。
 
 # 守ること
 1. 私はブラウザで設定画面を操作しません。準備はすべて setup.js で自動化してください。
